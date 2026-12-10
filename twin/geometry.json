@@ -1,0 +1,744 @@
+{
+  "floors": {
+    "1F": {
+      "outline": [
+        [
+          0,
+          3.038
+        ],
+        [
+          4.962,
+          3.038
+        ],
+        [
+          4.962,
+          1.013
+        ],
+        [
+          13.064,
+          1.013
+        ],
+        [
+          13.064,
+          0
+        ],
+        [
+          17.115,
+          0
+        ],
+        [
+          17.115,
+          1.013
+        ],
+        [
+          31.294,
+          1.013
+        ],
+        [
+          31.294,
+          5.064
+        ],
+        [
+          35.243,
+          5.064
+        ],
+        [
+          35.243,
+          16.204
+        ],
+        [
+          33.319,
+          16.204
+        ],
+        [
+          33.319,
+          17.723
+        ],
+        [
+          31.8,
+          19.242
+        ],
+        [
+          12.052,
+          19.242
+        ],
+        [
+          11.039,
+          18.229
+        ],
+        [
+          11.039,
+          17.217
+        ],
+        [
+          4.962,
+          17.217
+        ],
+        [
+          4.962,
+          16.204
+        ],
+        [
+          0,
+          16.204
+        ]
+      ],
+      "rooms": [
+        {
+          "rects": [
+            [
+              0,
+              3.038,
+              4.962,
+              6.887
+            ]
+          ],
+          "en": "Lily Room",
+          "ja": "リリーの部屋",
+          "t": "guest"
+        },
+        {
+          "rects": [
+            [
+              4.962,
+              1.013,
+              8.102,
+              6.583
+            ]
+          ],
+          "en": "Garage",
+          "ja": "ガレージ",
+          "t": "garage"
+        },
+        {
+          "rects": [
+            [
+              13.064,
+              0,
+              4.051,
+              1.013
+            ]
+          ],
+          "en": "Entrance",
+          "ja": "玄関",
+          "t": "circ"
+        },
+        {
+          "rects": [
+            [
+              13.064,
+              1.013,
+              4.051,
+              6.583
+            ]
+          ],
+          "en": "Reception",
+          "ja": "受付",
+          "t": "circ"
+        },
+        {
+          "rects": [
+            [
+              17.115,
+              1.013,
+              3.849,
+              6.583
+            ]
+          ],
+          "en": "Kitchen",
+          "ja": "台所",
+          "t": "service"
+        },
+        {
+          "rects": [
+            [
+              20.964,
+              1.013,
+              6.481,
+              6.583
+            ]
+          ],
+          "en": "Games Room",
+          "ja": "ゲーム室",
+          "t": "social"
+        },
+        {
+          "rects": [
+            [
+              27.445,
+              1.013,
+              3.849,
+              4.051
+            ],
+            [
+              27.445,
+              5.064,
+              1.823,
+              2.532
+            ]
+          ],
+          "en": "",
+          "ja": "",
+          "t": "service"
+        },
+        {
+          "rects": [
+            [
+              4.962,
+              7.596,
+              24.306,
+              2.329
+            ]
+          ],
+          "en": "Hallway",
+          "ja": "廊下",
+          "t": "circ"
+        },
+        {
+          "rects": [
+            [
+              4.962,
+              9.925,
+              5.064,
+              6.178
+            ],
+            [
+              4.962,
+              16.103,
+              5.064,
+              1.114
+            ]
+          ],
+          "en": "Tulip Room",
+          "ja": "チューリップの部屋",
+          "t": "guest"
+        },
+        {
+          "rects": [
+            [
+              10.026,
+              9.925,
+              5.57,
+              6.279
+            ]
+          ],
+          "en": "Living Room",
+          "ja": "リビング",
+          "t": "social"
+        },
+        {
+          "rects": [
+            [
+              15.596,
+              9.925,
+              8.608,
+              6.279
+            ]
+          ],
+          "en": "Kitchen & Dining",
+          "ja": "台所・ダイニング",
+          "t": "social"
+        },
+        {
+          "rects": [
+            [
+              24.204,
+              9.925,
+              5.064,
+              6.279
+            ]
+          ],
+          "en": "Jasmine Room",
+          "ja": "ジャスミンの部屋",
+          "t": "guest"
+        },
+        {
+          "rects": [
+            [
+              29.268,
+              6.076,
+              5.975,
+              10.128
+            ],
+            [
+              29.268,
+              5.064,
+              5.975,
+              1.012
+            ]
+          ],
+          "en": "Lavender Room",
+          "ja": "ラベンダーの部屋",
+          "t": "guest"
+        },
+        {
+          "rects": [
+            [
+              0,
+              9.925,
+              4.962,
+              6.279
+            ]
+          ],
+          "en": "Open ground",
+          "ja": "外部",
+          "t": "deck"
+        },
+        {
+          "rects": [
+            [
+              10.026,
+              16.204,
+              1.013,
+              1.013
+            ],
+            [
+              11.039,
+              16.204,
+              1.013,
+              2.532
+            ],
+            [
+              12.052,
+              16.204,
+              19.748,
+              3.038
+            ],
+            [
+              31.8,
+              16.204,
+              1.519,
+              2.279
+            ]
+          ],
+          "en": "Deck / Terrace",
+          "ja": "ウッドデッキ",
+          "t": "deck"
+        }
+      ]
+    },
+    "2F": {
+      "outline": [
+        [
+          0,
+          3.038
+        ],
+        [
+          22.888,
+          3.038
+        ],
+        [
+          22.888,
+          0
+        ],
+        [
+          30.9,
+          0
+        ],
+        [
+          30.9,
+          16.204
+        ],
+        [
+          4.659,
+          16.204
+        ],
+        [
+          4.659,
+          15.191
+        ],
+        [
+          3.646,
+          15.191
+        ],
+        [
+          3.646,
+          8.102
+        ],
+        [
+          0,
+          8.102
+        ]
+      ],
+      "rooms": [
+        {
+          "rects": [
+            [
+              0,
+              3.038,
+              3.95,
+              5.064
+            ]
+          ],
+          "en": "Sakura Bathroom",
+          "ja": "桜・浴室",
+          "t": "service"
+        },
+        {
+          "rects": [
+            [
+              3.95,
+              3.038,
+              1.62,
+              3.038
+            ]
+          ],
+          "en": "Closet",
+          "ja": "収納",
+          "t": "service"
+        },
+        {
+          "rects": [
+            [
+              5.57,
+              3.038,
+              17.318,
+              3.038
+            ],
+            [
+              10.735,
+              8.001,
+              6.178,
+              8.203
+            ]
+          ],
+          "en": "Open to below",
+          "ja": "吹抜け（1階が見える）",
+          "t": "deck"
+        },
+        {
+          "rects": [
+            [
+              4.659,
+              6.076,
+              6.076,
+              10.128
+            ],
+            [
+              3.646,
+              8.102,
+              1.013,
+              7.089
+            ],
+            [
+              3.95,
+              6.076,
+              0.709,
+              2.026
+            ]
+          ],
+          "en": "Sakura Room",
+          "ja": "桜の部屋",
+          "t": "guest"
+        },
+        {
+          "rects": [
+            [
+              10.735,
+              6.076,
+              14.685,
+              1.925
+            ],
+            [
+              22.888,
+              8.001,
+              2.532,
+              4.152
+            ]
+          ],
+          "en": "Hallway",
+          "ja": "廊下",
+          "t": "circ"
+        },
+        {
+          "rects": [
+            [
+              16.913,
+              8.001,
+              3.949,
+              8.203
+            ]
+          ],
+          "en": "Daffodil Room",
+          "ja": "スイセンの部屋",
+          "t": "guest"
+        },
+        {
+          "rects": [
+            [
+              20.862,
+              8.001,
+              2.026,
+              4.152
+            ],
+            [
+              20.862,
+              12.153,
+              4.558,
+              4.051
+            ]
+          ],
+          "en": "Suite Kitchen & Dining",
+          "ja": "スイート台所・ダイニング",
+          "t": "social"
+        },
+        {
+          "rects": [
+            [
+              22.888,
+              0,
+              8.012,
+              6.076
+            ]
+          ],
+          "en": "Hydrangea King",
+          "ja": "あじさい・キングの部屋",
+          "t": "guest"
+        },
+        {
+          "rects": [
+            [
+              25.42,
+              6.076,
+              5.48,
+              3.646
+            ]
+          ],
+          "en": "Bathroom",
+          "ja": "浴室",
+          "t": "service"
+        },
+        {
+          "rects": [
+            [
+              25.42,
+              9.722,
+              5.48,
+              6.482
+            ]
+          ],
+          "en": "Bunk Room",
+          "ja": "2段ベッドの部屋",
+          "t": "guest"
+        }
+      ]
+    }
+  },
+  "inventory": [
+    {
+      "name": "Guest tables — bought in",
+      "ja": "テーブル装飾 — 購入",
+      "group": 0,
+      "items": [
+        {
+          "key": "0:0",
+          "name": "Table centre runner",
+          "ja": "テーブルセンター",
+          "qty": 12,
+          "note": "3 per table × 4 tables — she has 7 in green, the rest to buy",
+          "noteJa": "1列1m80を3本 × 4列 — 若草色は7本あり、不足分は購入"
+        },
+        {
+          "key": "0:1",
+          "name": "Eucalyptus garland",
+          "ja": "ユーカリ ガーランド",
+          "qty": 12,
+          "note": "recut for four tables",
+          "noteJa": "4卓で計算し直し"
+        },
+        {
+          "key": "0:2",
+          "name": "Cup candles, box of 50",
+          "ja": "カップキャンドル（50個入）",
+          "qty": 1,
+          "note": "",
+          "noteJa": ""
+        },
+        {
+          "key": "0:3",
+          "name": "IKEA candles",
+          "ja": "IKEAキャンドル",
+          "qty": 4,
+          "note": "",
+          "noteJa": ""
+        },
+        {
+          "key": "0:4",
+          "name": "Stand candles",
+          "ja": "スタンドキャンドル",
+          "qty": 2,
+          "note": "",
+          "noteJa": ""
+        },
+        {
+          "key": "0:5",
+          "name": "Fresh or artificial flowers",
+          "ja": "生花または造花",
+          "qty": 12,
+          "note": "recut for four tables; fresh or artificial still open",
+          "noteJa": "4卓で計算し直し。生花か造花かは未定"
+        },
+        {
+          "key": "0:6",
+          "name": "Chair rental",
+          "ja": "椅子レンタル",
+          "qty": 2,
+          "note": "",
+          "noteJa": ""
+        },
+        {
+          "key": "0:7",
+          "name": "Napkins and oshibori",
+          "ja": "ナプキン・おしぼり",
+          "qty": 1,
+          "note": "",
+          "noteJa": ""
+        }
+      ]
+    },
+    {
+      "name": "Guest tables — hired from Laule’a",
+      "ja": "テーブル装飾 — Laule’aレンタル",
+      "group": 1,
+      "items": [
+        {
+          "key": "1:0",
+          "name": "Number stands",
+          "ja": "ナンバースタンド",
+          "qty": 6,
+          "note": "can be dropped — name cards on seats instead",
+          "noteJa": "なくてもOK。座席に名前カードでも"
+        },
+        {
+          "key": "1:1",
+          "name": "Flower vases, small",
+          "ja": "フラワーベース（小）",
+          "qty": 16,
+          "note": "",
+          "noteJa": ""
+        },
+        {
+          "key": "1:2",
+          "name": "Napkin holders",
+          "ja": "ナプキンホルダー",
+          "qty": 12,
+          "note": "wooden box",
+          "noteJa": "木の箱"
+        },
+        {
+          "key": "1:3",
+          "name": "Menu stands",
+          "ja": "メニュースタンド",
+          "qty": 12,
+          "note": "",
+          "noteJa": ""
+        },
+        {
+          "key": "1:4",
+          "name": "Stand candle holders",
+          "ja": "スタンドキャンドルホルダー",
+          "qty": 12,
+          "note": "",
+          "noteJa": ""
+        },
+        {
+          "key": "1:5",
+          "name": "Candle glass holders, small",
+          "ja": "キャンドルグラスホルダー（小）",
+          "qty": 18,
+          "note": "",
+          "noteJa": ""
+        },
+        {
+          "key": "1:6",
+          "name": "Candle glass holders, medium",
+          "ja": "キャンドルグラスホルダー（中）",
+          "qty": 18,
+          "note": "",
+          "noteJa": ""
+        },
+        {
+          "key": "1:7",
+          "name": "Candle glass holders, large",
+          "ja": "キャンドルグラスホルダー（大）",
+          "qty": 12,
+          "note": "",
+          "noteJa": ""
+        },
+        {
+          "key": "1:8",
+          "name": "Wood slices",
+          "ja": "ウッドスライス",
+          "qty": 2,
+          "note": "",
+          "noteJa": ""
+        }
+      ]
+    },
+    {
+      "name": "Ceremony — every line marked “consider removing”",
+      "ja": "挙式会場 — 全項目「なくすか要検討」",
+      "group": 2,
+      "items": [
+        {
+          "key": "2:0",
+          "name": "Large vase stands",
+          "ja": "フラワーベーススタンド大",
+          "qty": 2,
+          "note": "",
+          "noteJa": ""
+        },
+        {
+          "key": "2:1",
+          "name": "Artificial flower rental",
+          "ja": "造花レンタル",
+          "qty": 1,
+          "note": "",
+          "noteJa": ""
+        },
+        {
+          "key": "2:2",
+          "name": "Fresh or artificial flowers",
+          "ja": "生花または造花",
+          "qty": 1,
+          "note": "",
+          "noteJa": ""
+        },
+        {
+          "key": "2:3",
+          "name": "Table rental",
+          "ja": "テーブルレンタル",
+          "qty": 1,
+          "note": "",
+          "noteJa": ""
+        },
+        {
+          "key": "2:4",
+          "name": "Garland or floral decoration",
+          "ja": "ガーランドまたは花などの装飾",
+          "qty": 1,
+          "note": "",
+          "noteJa": ""
+        },
+        {
+          "key": "2:5",
+          "name": "Bouquet stand",
+          "ja": "ブーケスタンド",
+          "qty": 1,
+          "note": "",
+          "noteJa": ""
+        },
+        {
+          "key": "2:6",
+          "name": "Working supplies",
+          "ja": "作業備品",
+          "qty": 1,
+          "note": "",
+          "noteJa": ""
+        }
+      ]
+    }
+  ],
+  "source": "Corrected LHPLAN in source/logic.js; FLOORPLANS-HANDOFF.md",
+  "scaleUncertainty": 0.03
+}
