@@ -3083,6 +3083,17 @@ function migrate(){
       }
     });
   }
+  /* patch 114 (2026-12-24): HERSHE-1212-26 Tahoe Live paid. Zelle $400 from Hershe LLC
+     landed 2026-12-17 (U.S. Bank alert). Jay said yes Dec 24. Match id + number + amount. */
+  if(!state.patch114){
+    state.patch114=true;
+    const inv=(state.invoices||[]).find(function(i){return i&&i.id==='mkvoinbo'&&i.number==='HERSHE-1212-26'&&Number(i.amount)===400});
+    if(inv&&inv.status!=='paid'){
+      inv.status='paid';inv.fresh=false;
+      const ev=(state.events||[]).find(function(e){return e&&e.id==='bft0rncy'&&e.invoiceId==='mkvoinbo'});
+      if(ev){ev.paid=true;ev.cleared=true}
+    }
+  }
   rollAnnual();
   save();
 }
