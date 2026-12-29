@@ -169,6 +169,7 @@ body{
   margin-top:16px;
 }
 @media(max-width:600px){.venue-grid{grid-template-columns:1fr;gap:32px}}
+html.is-ja .en-only,html.jp-link .en-only{display:none}
 .venue-block-label{
   font-size:10px;font-weight:600;letter-spacing:3px;
   text-transform:uppercase;color:var(--lake);margin-bottom:10px;
@@ -911,6 +912,12 @@ html.jwrap body{word-break:keep-all;overflow-wrap:break-word}
         <p class="venue-block-label" data-en="Getting There" data-ja="アクセス">Getting There</p>
         <p class="venue-block-value" data-en="Fly into Sapporo" data-ja="新千歳空港へ">Fly into Sapporo</p>
         <p class="venue-block-sub" data-en="From New Chitose Airport (CTS), about 2 hours to Lake Toya." data-ja="新千歳空港（CTS）より洞爺湖まで約2時間。">From New Chitose Airport (CTS), about 2 hours to Lake Toya.</p>
+      </div>
+      <!-- English guests only (Jay 28 Dec). Hidden in Japanese and for anyone who came in on the Japan link. -->
+      <div class="fi en-only">
+        <p class="venue-block-label">Where You&rsquo;ll Stay</p>
+        <p class="venue-block-value">June 4 &amp; 5 are on us</p>
+        <p class="venue-block-sub">We&rsquo;re covering two nights <b>only</b>: June 4, the night before the wedding, and June 5, the wedding night. Family will stay at the venue lodge, and everyone else will be hosted very close to the venue. If you&rsquo;d like a different place, you&rsquo;re welcome to book elsewhere at your own expense.</p>
       </div>
     </div>
   </div>
@@ -1856,6 +1863,7 @@ window.toggleLang=function(instant){
    The language button still works on both. ---------- */
 (function(){
   var want=(new URLSearchParams(location.search).get('lang')||'').toLowerCase();
+  if(want==='ja'||want==='jp') document.documentElement.classList.add('jp-link');   /* Japan link: English-only notes stay hidden even after switching to English */
   if((want==='ja'||want==='jp')&&!(typeof lang!=='undefined'&&lang==='ja')) window.toggleLang(true);
 })();
 </script>
