@@ -5,6 +5,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="robots" content="noindex,nofollow">
 <title>Jay & Hikaru · June 5, 2027</title>
+  <meta name="description" content="Our wedding at Lake Toya, Hokkaido, Saturday June 5, 2027. Please RSVP by March 1, 2027.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://matsumotojay.github.io/hq/invite/">
+  <meta property="og:title" content="Jay & Hikaru · June 5, 2027">
+  <meta property="og:description" content="Our wedding at Lake Toya, Hokkaido, Saturday June 5, 2027. Please RSVP by March 1, 2027.">
+  <meta property="og:image" content="https://matsumotojay.github.io/hq/invite/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,600&family=Nunito:wght@300;400;500;600&family=Noto+Serif+JP:wght@300;400&family=Shippori+Mincho+B1:wght@500;600&family=Caveat:wght@500;600&family=Yomogi&display=swap" rel="stylesheet">
 <style>
@@ -885,7 +894,7 @@ html.jwrap body{word-break:keep-all;overflow-wrap:break-word}
       <div class="fi">
         <p class="venue-block-label" data-en="Where" data-ja="場所">Where</p>
         <p class="venue-block-value" data-en="Lake Toya, Hokkaido" data-ja="北海道・洞爺湖">Lake Toya, Hokkaido</p>
-        <p class="venue-block-sub"><b data-en="Lakehouse at Toyako" data-ja="レイクハウス アット洞爺湖">Lakehouse at Toyako</b><br>Takarada 9-3, Toyako-cho<br>Abuta-gun, Hokkaido, Japan</p>
+        <p class="venue-block-sub"><b data-en="Lakehouse at Toyako" data-ja="レイクハウス アット洞爺湖">Lakehouse at Toyako</b><br><span data-en="Takarada 9-3, Toyako-cho" data-ja="〒049-5813">Takarada 9-3, Toyako-cho</span><br><span data-en="Abuta-gun, Hokkaido 049-5813, Japan" data-ja="北海道虻田郡洞爺湖町財田9-3">Abuta-gun, Hokkaido 049-5813, Japan</span></p>
         <a href="https://maps.google.com/?cid=12783582422747358192" rel="noopener" target="_blank" class="map-btn" data-en="View on map →" data-ja="地図を見る →">View on map →</a>
       </div>
       <div class="fi">
@@ -996,32 +1005,34 @@ html.jwrap body{word-break:keep-all;overflow-wrap:break-word}
     <h2 class="section-title fi" data-en="RSVP" data-ja="出欠のご確認">RSVP</h2>
     <div class="petal-divider fi" style="color:rgba(255,255,255,.22)"><svg viewBox="0 0 70 16" aria-hidden="true"><ellipse cx="35" cy="8" rx="5" ry="1.8"/><ellipse cx="35" cy="8" rx="15" ry="4.2" opacity=".65"/><ellipse cx="35" cy="8" rx="30" ry="7" opacity=".32"/></svg></div>
     <p class="rsvp-sub fi" data-en="Please let us know by March 1, 2027. We can't wait to see you there 🥹" data-ja="2027年3月1日までにご返信ください。会えるのを楽しみにしています 🥹">Please let us know by March 1, 2027. We can't wait to see you there 🥹</p>
-    <form class="rsvp-form fi" onsubmit="submitRSVP(event)">
+    <form class="rsvp-form fi" id="rsvp-form" onsubmit="submitRSVP(event)">
       <div class="f-row">
-        <div class="f-group"><label data-en="First Name" data-ja="名">First Name</label><input type="text" placeholder="Jay" required></div>
-        <div class="f-group"><label data-en="Last Name" data-ja="姓">Last Name</label><input type="text" placeholder="Matsumoto" required></div>
+        <div class="f-group"><label data-en="First Name" data-ja="名">First Name</label><input name="first" type="text" placeholder="Jay" maxlength="40" autocomplete="given-name" required></div>
+        <div class="f-group"><label data-en="Last Name" data-ja="姓">Last Name</label><input name="last" type="text" placeholder="Matsumoto" maxlength="40" autocomplete="family-name" required></div>
       </div>
-      <div class="f-group"><label data-en="Email" data-ja="メール">Email</label><input type="email" placeholder="you@example.com" required></div>
+      <div class="f-group"><label data-en="Email" data-ja="メール">Email</label><input name="email" type="email" placeholder="you@example.com" maxlength="120" autocomplete="email" required></div>
       <div class="f-group">
         <label data-en="Will you be there?" data-ja="ご出席">Will you be there?</label>
-        <select required>
+        <select name="coming" required>
           <option value="" data-en="Let us know..." data-ja="お知らせください">Let us know...</option>
           <option value="yes" data-en="Joyfully coming! 🎉" data-ja="喜んで出席します 🎉">Joyfully coming! 🎉</option>
           <option value="no" data-en="Sadly can't make it" data-ja="残念ながら欠席します">Sadly can't make it</option>
         </select>
       </div>
-      <div class="f-group"><label data-en="Plus One? (name)" data-ja="同伴者（名前）">Plus One? (name)</label><input type="text" placeholder="Leave blank if none"></div>
+      <div class="f-group"><label data-en="Plus One? (name)" data-ja="同伴者（名前）">Plus One? (name)</label><input name="plus" type="text" placeholder="Leave blank if none" data-ph-en="Leave blank if none" data-ph-ja="いない場合は空欄で" maxlength="80"></div>
       <div class="f-group">
         <label data-en="Will you be drinking?" data-ja="お酒は飲まれますか？">Will you be drinking?</label>
         <p style="font-size:.8rem;opacity:.65;margin:.1rem 0 .45rem;line-height:1.5" data-en="This helps us plan rides home and stock the bar just right. Nothing more!" data-ja="お帰りの送迎とドリンクの準備の参考にさせていただきます。">This helps us plan rides home and stock the bar just right. Nothing more!</p>
-        <select>
+        <select name="drink">
           <option value="" data-en="Let us know..." data-ja="お知らせください">Let us know...</option>
           <option value="yes" data-en="Yes, happily 🍾" data-ja="はい、いただきます 🍾">Yes, happily 🍾</option>
           <option value="no" data-en="No, driving or just not drinking" data-ja="いいえ（運転・飲まない）">No, driving or just not drinking</option>
         </select>
       </div>
-      <div class="f-group"><label data-en="Dietary needs?" data-ja="食物アレルギー等">Dietary needs?</label><textarea placeholder="Vegetarian, allergies, etc. Or just say none!"></textarea></div>
+      <div class="f-group"><label data-en="Dietary needs?" data-ja="食物アレルギー等">Dietary needs?</label><textarea name="diet" placeholder="Vegetarian, allergies, etc. Or just say none!" data-ph-en="Vegetarian, allergies, etc. Or just say none!" data-ph-ja="ベジタリアン、アレルギーなど。なければ「なし」とご記入ください" maxlength="600"></textarea></div>
+      <input class="ask-hp" name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
       <button type="submit" class="rsvp-btn" data-en="Send my RSVP 💌" data-ja="送信する 💌">Send my RSVP 💌</button>
+      <p class="ask-msg" id="rsvp-msg" role="status" aria-live="polite"></p>
     </form>
     <div class="ask fi" id="ask">
       <p class="eyebrow" style="justify-content:center" data-en="Ask us anything" data-ja="なんでも聞いてください">Ask us anything</p>
@@ -1081,7 +1092,7 @@ html.jwrap body{word-break:keep-all;overflow-wrap:break-word}
     </svg>
     <span class="tm-lb tm-venue" style="left:61.95%;top:18.04%"><small data-en="Venue" data-ja="会場">Venue</small><b data-en="Lakehouse at Toyako" data-ja="レイクハウス アット洞爺湖">Lakehouse at Toyako</b></span>
     <span class="tm-lb tm-stn" style="left:22.91%;top:84.03%"><b data-en="Toya Station (JR)" data-ja="洞爺駅">Toya Station (JR)</b></span>
-    <span class="tm-pill" style="left:20.00%;top:50.00%"><b data-en="30 min by car" data-ja="車で30分">30 min by car</b><small data-en="Taxi about ¥5,000" data-ja="タクシー ¥5,000程度">Taxi about ¥5,000</small></span>
+    <span class="tm-pill" style="left:20.00%;top:50.00%"><b data-en="30 min by car" data-ja="車で30分">30 min by car</b><small data-en="Taxi about ¥5,000 ($31)" data-ja="タクシー ¥5,000程度">Taxi about ¥5,000 ($31)</small></span>
     <span class="tm-tx tm-lake" style="left:66.67%;top:70.83%"><span data-en="Lake Toya" data-ja="洞爺湖">Lake Toya</span></span>
     <span class="tm-tx tm-isle" style="left:56.33%;top:42.00%"><span data-en="Nakajima" data-ja="中島">Nakajima</span></span>
     <span class="tm-tx tm-usu" style="left:54.48%;top:87.55%"><span data-en="Mt. Usu" data-ja="有珠山">Mt. Usu</span></span>
@@ -1192,12 +1203,39 @@ function animPlane() {
 animPlane();
 
 // RSVP
+/* RSVP (Jay 28 Dec): sends to Firestore guestq, the same box as "Questions for us" (guests may only add;
+   Jay and Hikaru read them on the dashboard). The text starts with "RSVP:" so the dashboard lists replies apart. */
 function submitRSVP(e){
   e.preventDefault();
-  const btn = e.target.querySelector('.rsvp-btn');
-  btn.textContent = lang==='en'?'Thank you! See you there!':'ありがとう！楽しみにしてます！';
-  btn.style.background='var(--lake)';btn.style.borderColor='var(--lake)';btn.disabled=true;
+  const f = e.target, btn = f.querySelector('.rsvp-btn'), msg = document.getElementById('rsvp-msg');
+  const ja = typeof lang!=='undefined' && lang==='ja';
+  const say = (en,jp,cls)=>{ msg.textContent = ja?jp:en; msg.className = 'ask-msg'+(cls?' '+cls:''); };
+  if(f.elements.website.value) return;   /* bots fill the hidden field */
+  const v = n => (f.elements[n].value||'').trim();
+  const who = (v('first')+' '+v('last')).trim().slice(0,80);
+  const coming = v('coming')==='yes';
+  const q = ['RSVP: '+(coming?'Coming':'Not coming'),
+    'Email: '+v('email'),
+    'Plus one: '+(v('plus')||'none'),
+    'Drinking: '+(v('drink')==='yes'?'Yes':v('drink')==='no'?'No':'not answered'),
+    'Dietary: '+(v('diet')||'none')].join('\n').slice(0,1500);
+  btn.disabled = true; say('Sending...','送信中...');
+  const body = {fields:{name:{stringValue:who},q:{stringValue:q},lang:{stringValue:ja?'ja':'en'},t:{integerValue:String(Date.now())}}};
+  fetch('https://firestore.googleapis.com/v1/projects/lake-toya-hq/databases/(default)/documents/guestq',
+    {method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)})
+    .then(r=>{ if(!r.ok) throw new Error('HTTP '+r.status);
+      btn.textContent = ja?'ありがとう！楽しみにしてます！':'Thank you! See you there!';
+      if(!coming) btn.textContent = ja?'ご連絡ありがとうございます':'Thank you for letting us know';
+      btn.style.background='var(--lake)'; btn.style.borderColor='var(--lake)';
+      say('Got it, your RSVP reached Jay and Hikaru. If anything changes, just send it again.','出欠が届きました。ありがとうございます！変更があれば、もう一度送信してください。','ok');
+      setTimeout(()=>{ btn.disabled=false; }, 4000); })
+    .catch(()=>{ btn.disabled = false;
+      say('That did not send. Check your connection and try again.','送信できませんでした。通信状況をご確認のうえ、もう一度お試しください。','err'); });
 }
+/* placeholders follow the language too */
+new MutationObserver(()=>{ const ja=document.documentElement.lang==='ja';
+  document.querySelectorAll('[data-ph-en]').forEach(el=>{ el.placeholder = el.getAttribute(ja?'data-ph-ja':'data-ph-en'); });
+}).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
 
 
 
