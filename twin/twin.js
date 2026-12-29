@@ -1,12 +1,12 @@
 import * as T from 'three';
-import { OrbitControls } from './vendor/OrbitControls.js?v=fbe7bf878a8b';
-import { TransformControls } from './vendor/TransformControls.js?v=fbe7bf878a8b';
-import { Sky } from './vendor/Sky.js?v=fbe7bf878a8b';
-import { buildVenue, V, SITE } from './scene.js?v=fbe7bf878a8b';
+import { OrbitControls } from './vendor/OrbitControls.js?v=adde4c38d624';
+import { TransformControls } from './vendor/TransformControls.js?v=adde4c38d624';
+import { Sky } from './vendor/Sky.js?v=adde4c38d624';
+import { buildVenue, V, SITE } from './scene.js?v=adde4c38d624';
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let lang='en';const tr=(en,ja)=>lang==='ja'?ja:en;
-const geometry=await fetch('./geometry.json?v=fbe7bf878a8b').then(r=>{if(!r.ok)throw Error('Geometry could not load');return r.json();});
+const geometry=await fetch('./geometry.json?v=adde4c38d624').then(r=>{if(!r.ok)throw Error('Geometry could not load');return r.json();});
 let data={authorized:false,people:[],seats:{},rooms:{},roomMap:{},roomInfo:[],inventory:geometry.inventory.flatMap(g=>g.items.map(i=>({...i,group:g.group}))),timeline:[],decisions:[]};
 let state={view:'estate',time:'sunset',floor:'exterior',names:false,edit:false,walk:false,measure:false,present:false,arch:'none',quality:'balanced'},selected=null,selectionBox=null,measurePts=[],measureObject=null,transition=null,dirty=true,tourTimer=null,draft={version:1,objects:{},checklist:{}},history=[];
 const viewport=$('#viewport'),canvas=$('#scene');

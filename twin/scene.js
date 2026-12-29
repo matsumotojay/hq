@@ -1,8 +1,8 @@
 import * as T from 'three';
-import { buildCouple } from './couple.js?v=fbe7bf878a8b';
-import { furnishRoom } from './furniture.js?v=fbe7bf878a8b';
-import { cutawayWallGeometry } from './walls.js?v=fbe7bf878a8b';
-import { mergeGeometries } from './vendor/BufferGeometryUtils.js?v=fbe7bf878a8b';
+import { buildCouple } from './couple.js?v=adde4c38d624';
+import { furnishRoom } from './furniture.js?v=adde4c38d624';
+import { cutawayWallGeometry } from './walls.js?v=adde4c38d624';
+import { mergeGeometries } from './vendor/BufferGeometryUtils.js?v=adde4c38d624';
 export const SITE={tent:{x:10.5,z:2.5},welcome:{x:12.3,z:14.1}};
 export const V=(x=0,y=0,z=0)=>new T.Vector3(x,y,z);
 let seed=83;function rand(){seed=(seed*1664525+1013904223)>>>0;return seed/4294967296;}
