@@ -170,6 +170,33 @@ body{
 }
 @media(max-width:600px){.venue-grid{grid-template-columns:1fr;gap:32px}}
 html.is-ja .en-only,html.jp-link .en-only{display:none}
+/* Flight plan, English guests only (Jay 29 Dec): one landing window so one bus picks everyone up. */
+.trip{margin-top:56px;padding:36px 32px 30px;background:var(--mist);border-radius:18px;text-align:center}
+.trip-head{font-family:'Cormorant Garamond',serif;font-size:30px;font-weight:500;color:var(--ink);line-height:1.2;margin:2px 0 6px;text-wrap:balance}
+.trip-sub{font-size:13px;color:var(--ink-soft);font-weight:300}
+.trip-steps{list-style:none;margin:30px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:18px;position:relative}
+.trip-steps::before{content:'';position:absolute;left:12.5%;right:12.5%;top:38px;border-top:2px dotted var(--lake-light)}
+.trip-steps li{position:relative;display:flex;flex-direction:column;align-items:center;gap:6px}
+.trip-day{font-size:10px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--lake-deep);background:#fff;border:1px solid var(--lake-light);border-radius:20px;padding:3px 10px;white-space:nowrap}
+.trip-dot{width:14px;height:14px;border-radius:50%;background:var(--lake);box-shadow:0 0 0 4px var(--mist);margin:4px 0 2px;position:relative;z-index:1}
+.trip-steps li.bus .trip-dot{background:var(--amber)}
+.trip-what{font-family:'Cormorant Garamond',serif;font-size:19px;font-weight:600;color:var(--ink);line-height:1.2}
+.trip-note{font-size:12px;color:var(--ink-soft);line-height:1.55;font-weight:300}
+.trip-why{margin:26px auto 0;max-width:560px;font-size:12.5px;color:var(--ink-soft);line-height:1.65;font-weight:300}
+.trip-why b,.trip-help b{font-weight:700;color:var(--lake-deep)}
+.trip-help{display:inline-block;margin-top:16px;font-size:13px;color:var(--ink);background:#fff;border:1px solid var(--lake-light);border-radius:22px;padding:8px 18px}
+@media(max-width:600px){
+  .trip{padding:28px 20px 24px}
+  .trip-head{font-size:26px}
+  .trip-steps{grid-template-columns:1fr;gap:0;text-align:left}
+  .trip-steps::before{display:none}
+  .trip-steps li:not(:last-child)::after{content:'';position:absolute;left:6px;top:18px;bottom:-2px;border-left:2px dotted var(--lake-light)}
+  .trip-steps li{display:grid;grid-template-columns:14px 1fr;column-gap:16px;row-gap:4px;align-items:start;padding-bottom:20px}
+  .trip-dot{grid-column:1;grid-row:1;margin:2px 0 0}
+  .trip-day{grid-column:2;grid-row:1;justify-self:start}
+  .trip-what{grid-column:2;grid-row:2}
+  .trip-note{grid-column:2;grid-row:3}
+}
 .venue-block-label{
   font-size:10px;font-weight:600;letter-spacing:3px;
   text-transform:uppercase;color:var(--lake);margin-bottom:10px;
@@ -919,6 +946,20 @@ html.jwrap body{word-break:keep-all;overflow-wrap:break-word}
         <p class="venue-block-value">June 4 &amp; 5 are on us</p>
         <p class="venue-block-sub">We&rsquo;re covering two nights <b>only</b>: June 4, the night before the wedding, and June 5, the wedding night. Family will stay at the venue lodge, and everyone else will be hosted very close to the venue. If you&rsquo;d like a different place, you&rsquo;re welcome to book elsewhere at your own expense.</p>
       </div>
+    </div>
+    <!-- English guests only (Jay 29 Dec): the flight we recommend, so one bus can pick everyone up. -->
+    <div class="trip fi en-only">
+      <p class="venue-block-label">Your Flight</p>
+      <p class="trip-head">Land at New Chitose by noon on Friday, June&nbsp;4</p>
+      <p class="trip-sub">That way one bus can pick everyone up at the airport.</p>
+      <ol class="trip-steps">
+        <li><span class="trip-day">Thu, June 3</span><span class="trip-dot"></span><span class="trip-what">Land in Tokyo (Haneda)</span><span class="trip-note">Spend the night in Tokyo. This night is on you.</span></li>
+        <li><span class="trip-day">Fri, June 4</span><span class="trip-dot"></span><span class="trip-what">Fly Haneda to New Chitose</span><span class="trip-note">Take a flight that leaves by 10&nbsp;AM. There&rsquo;s one about every 30&nbsp;minutes.</span></li>
+        <li class="bus"><span class="trip-day">Fri, about 1 PM</span><span class="trip-dot"></span><span class="trip-what">Get on our bus</span><span class="trip-note">Right at the airport. About 2&nbsp;hours to the lake.</span></li>
+        <li class="bus"><span class="trip-day">Sun, June 6</span><span class="trip-dot"></span><span class="trip-what">Bus back to the airport</span><span class="trip-note">After 10&nbsp;AM checkout. Book your flight home for 2&nbsp;PM or&nbsp;later.</span></li>
+      </ol>
+      <p class="trip-why"><b>Why Haneda?</b> Most flights to New Chitose leave from Haneda, not Narita. And a night in Tokyo means a late flight from the US won&rsquo;t make you miss the bus.</p>
+      <p class="trip-help"><b>Flights not lining up?</b> Message Jay and we&rsquo;ll figure it out.</p>
     </div>
   </div>
 </section>
